@@ -1,171 +1,42 @@
 # Hélder Mateus
 
-Profissional de **Projetos e Gestão** com foco em **automação, IA aplicada a negócios, sistemas operacionais e produtos digitais**.
+**Automação de processos, integração de sistemas e desenvolvimento de soluções digitais.**
 
-Meu trabalho gira em torno de transformar processos manuais, fluxos legados e operações complexas em sistemas mais claros, rastreáveis e úteis para quem realmente opera o negócio.
+Profissional de tecnologia com experiência em análise de projetos, processos operacionais e desenvolvimento de soluções web. Atuo na conexão entre necessidades de negócio, software, dados e pessoas, buscando simplificar operações e reduzir trabalho manual.
 
----
+## Áreas de atuação
 
-## Sobre mim
+- **Automação de processos:** mapeamento de rotinas, fluxos de trabalho e redução de tarefas repetitivas.
+- **Integração de sistemas:** comunicação entre plataformas, APIs, webhooks e sistemas legados.
+- **Implantação de software:** levantamento de requisitos, configuração, testes, documentação e adequação de soluções às necessidades da operação.
+- **Desenvolvimento web:** interfaces, serviços de backend, portais, painéis administrativos e aplicações.
+- **Inteligência artificial aplicada:** agentes, automações, organização de informações e apoio à tomada de decisão.
+- **Dados e processos:** consultas, estruturação de informações, indicadores e acompanhamento operacional.
 
-Atuo construindo soluções que conectam:
+## Experiência prática
 
-- **processo**
-- **dados**
-- **regra de negócio**
-- **interface**
-- **decisão**
+Minha trajetória inclui projetos voltados a operações corporativas, transporte coletivo, atendimento digital, gestão operacional e produtos digitais.
 
-Meu foco não é tecnologia por tecnologia.  
-Meu foco é usar software, automação e IA para melhorar a operação de verdade.
+Entre as iniciativas em que trabalhei estão sistemas internos de gestão, planejamento de férias, portais de treinamento, fluxos de auditoria, integrações com sistemas legados e soluções de atendimento.
 
-Tenho trabalhado principalmente em iniciativas ligadas a:
+Tenho familiaridade prática com diferentes linguagens, frameworks, bancos de dados, ferramentas de automação e ambientes de desenvolvimento. A escolha da tecnologia depende do problema, dos recursos disponíveis e das necessidades de cada projeto.
 
-- operações corporativas
-- transporte coletivo
-- automação de processos
-- portais internos
-- atendimento digital
-- produtos web
-- ecossistemas de conteúdo e educação digital
+Parte dos meus projetos permanece em repositórios privados por envolver informações corporativas ou estratégicas.
 
----
+## LUDUS
 
-## O que eu construo
+Sou fundador da **[LUDUS](https://aluno.cakto.com.br/app/area/ludus)**, iniciativa de inteligência de mercado e consultoria estratégica para gamers.
 
-### Sistemas operacionais e automação
-Projetos voltados para rotina real de empresa, com foco em controle, rastreabilidade, produtividade e redução de atrito operacional.
+O projeto reúne pesquisa de mercado, criação de conteúdo, desenvolvimento de produtos digitais e integração de plataformas, com foco nas oportunidades profissionais do universo gamer.
 
-Exemplos:
-- sistemas de gestão operacional
-- planejamento contínuo de férias
-- portais internos de treinamento
-- fluxos de auditoria
-- integrações com sistemas legados
-- conectores para consulta estruturada de dados
+## Como trabalho
 
-### Produtos digitais e experiência web
-Criação de plataformas, sites e aplicações com foco em clareza, performance e experiência de uso.
+Sou autodidata, com interesse por diferentes áreas do conhecimento e pensamento sistêmico. Busco compreender o processo antes de propor uma solução, documentar decisões e utilizar a tecnologia para gerar resultados concretos.
 
-Exemplos:
-- portais institucionais
-- painéis administrativos
-- experiências web orientadas a conversão
-- produtos digitais com visão de negócio
-
-### IA aplicada a processos e decisão
-Uso IA como camada prática de trabalho, não como enfeite.
-
-Exemplos:
-- apoio a atendimento
-- busca e interpretação de dados
-- organização de contexto
-- automação de fluxos
-- suporte a análise e tomada de decisão
-
----
-
-## Projetos em destaque
-
-### Grupo Viamão
-Construção de sistemas e iniciativas voltadas à operação real, incluindo atendimento digital, gestão operacional, planejamento e portais internos.
-
-Projetos relacionados:
-- Chat Web Viamão
-- SGO
-- Novo Site Viamão
-- Planejador de Férias
-- Portal do Programa de Treinamento SST
-- VIA MCP PASS
-
-### LUDUS
-Ecossistema autoral voltado a educação, carreira, games e produto digital.
-
-Frentes relacionadas:
-- LUDUS HQ
-- LUDUS Site
-- Programa de Evolução
-- Plano de Carreira
-
-### Produto e inteligência comercial
-Estruturas voltadas a CRM, atendimento, omnichannel, IA e organização de operação comercial.
-
-Projeto relacionado:
-- Ecossistema de Inteligência Tecmold
-
-> Boa parte dos projetos listados acima está em ambiente privado por envolver contexto corporativo, operação interna ou materiais estratégicos.
-
----
-
-## Stack recorrente
-
-### Linguagens e base
-- TypeScript
-- Python
-- SQL
-- Markdown
-
-### Frontend
-- React
-- Next.js
-- Vite
-- Tailwind CSS
-- Framer Motion
-- shadcn/ui
-
-### Backend
-- Node.js
-- Express
-- NestJS
-- Fastify
-- FastAPI
-
-### Dados e infraestrutura
-- PostgreSQL
-- Prisma
-- TypeORM
-- SQLAlchemy
-- Docker
-- Docker Compose
-
-### Automação e IA
-- n8n
-- OpenAI API
-- fluxos orientados a contexto
-- conectores e estruturas MCP
-- busca, classificação e apoio operacional com IA
-
----
-
-## Como eu penso trabalho
-
-Alguns princípios que guiam meus projetos:
-
-- software precisa servir à operação, não o contrário
-- interface boa reduz erro, atrito e retrabalho
-- dado sem contexto não decide nada
-- automação boa é a que simplifica o processo real
-- IA precisa entrar onde gera ganho concreto
-
-Também gosto de estruturar repositórios com documentação operacional, contexto, backlog e material de decisão para manter a execução organizada ao longo do tempo.
-
----
-
-## Foco atual
-
-Hoje estou aprofundando meu trabalho em:
-
-- automação empresarial
-- IA aplicada a negócios
-- ciência de dados aplicada à operação
-- painéis e sistemas de apoio à decisão
-- produtos digitais com base em processos reais
-- construção do ecossistema **LUDUS**
-
----
+Tenho interesse em oportunidades remotas e projetos nas áreas de automação, integração, implantação de sistemas, análise de processos e desenvolvimento de soluções digitais.
 
 ## Contato
 
-- LinkedIn: [linkedin.com/in/helmateus](https://www.linkedin.com/in/helmateus/)
-- E-mail: [helmateus@outlook.com](mailto:helmateus@outlook.com)
-- Instagram: [instagram.com/helmateus](https://instagram.com/helmateus)
+- [LinkedIn](https://www.linkedin.com/in/helmateus/)
+- [E-mail](mailto:helmateus@outlook.com)
+- [Instagram](https://instagram.com/helmateus)
